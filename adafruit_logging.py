@@ -162,7 +162,7 @@ class Formatter:
     style. All others are currently ignored
 
     The only two styles currently supported are '%' and '{'. The default
-    style is '{'
+    style is '%'
     """
 
     def __init__(
