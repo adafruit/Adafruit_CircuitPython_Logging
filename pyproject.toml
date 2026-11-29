@@ -37,7 +37,7 @@ classifiers = [
 dynamic = ["dependencies", "optional-dependencies"]
 
 [tool.setuptools]
-py-modules = ["adafruit_logging"]
+packages = ["adafruit_logging"]
 
 [tool.setuptools.dynamic]
 dependencies = {file = ["requirements.txt"]}
